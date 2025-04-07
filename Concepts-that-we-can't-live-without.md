@@ -26,10 +26,10 @@ circleArea2= pow(math.pi,2)*4
 ## Recursion
 Functional programming doesn't recognise 'for' and 'while' loops, all need for iteration should be solved through recursion.
 ```python
-fib(n)
-    if (n <= 1) # End condition
-        return 1;
-    else
+def fib(n):
+    if (n <= 1): # End condition
+        return 1
+    else:
         return fib(n - 1) + fib(n - 2); #Same function call
 ```
 ## Variable immutability
