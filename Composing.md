@@ -1,6 +1,6 @@
 Seeing this title you may think 'Oh! I'm on the wrong page.' You are in the right place, but we are not going to try creating new timeless piece.<br>
 Let's start from the beginning. While writing functional programs one naturally will accumulate whole library of functions. In this case next most rational step is to use already existing functions to create new ones and this exactly is composing.<br>
-## Implementation examples
+## Examples
 In python we don't have ready to go implementation, but we can do this in few ways depending on what way need.
 <br> 
 ### Most intuitive
