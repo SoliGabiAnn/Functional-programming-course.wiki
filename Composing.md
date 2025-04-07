@@ -21,6 +21,7 @@ def compose(*callables):
 ```
 <br>
 If we want to do it cleaner way, functools.reduce can be used.
+
 ```python
 from functools import reduce
 
