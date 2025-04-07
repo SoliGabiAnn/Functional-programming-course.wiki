@@ -7,13 +7,14 @@ It can have any number of arguments, defined as "arg1, arg2" etc. They can be th
 Sometimes, a small function that is used only once is needed, a lambda expression is perfect for that job. Lambdas can be also used as a way to compose outputs of multiple functions. 
 
 ## Examples
+### Simple Lambda
 ```python
 add = lambda x, y: x + y
 print(add(3, 5))  # Output: 8
 ```
 Here, the lambda is used as a shorthand for defining a non-anonymous function. Counterintuitively, lambdas can be assigned to a variable, for the sake of one-line function defining.
 ***
-
+### Lambda in `sorted`
 ```python
 words = ['banana', 'apple', 'cherry']
 words_sorted = sorted(words, key=lambda word: len(word))
@@ -22,7 +23,7 @@ print(words_sorted)  # Output: ['apple', 'banana', 'cherry']
 Here, the lambda is used as an argument for `sorted` function. It will sort the list by the values returned by lambda, in this case the word lengths.
 
 ***
-
+### Lambda in tkinker
 ```python
 import tkinter as tk
 
