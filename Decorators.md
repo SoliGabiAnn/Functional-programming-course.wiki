@@ -45,3 +45,24 @@ def greet(name):
 greet("Alice")
 ```
 This code repeats "Hello Alice" three times, as specified in the decorator argument.
+***
+### Timing Decorator
+```python
+import time
+
+def timer(func):
+    def wrapper(*args, **kwargs):
+        start_time = time.perf_counter()
+        result = func(*args, **kwargs)
+        end_time = time.perf_counter()
+        print(f"Function {func.__name__} took {end_time - start_time:.4f} seconds")
+        return result
+    return wrapper
+
+@timer
+def slow_function():
+    time.sleep(2)
+
+slow_function()
+``` 
+This decorator measures how long our function was executing.
