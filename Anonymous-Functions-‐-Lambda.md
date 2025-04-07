@@ -1,5 +1,4 @@
-Anonymous function are a vital tool for creating functional code. Basically, they are a way of defining inline functions without storing them under a variable (name). They are implemented with lambda expressions. Nearly all (if not all) functions rely on them. 
-Counterintuitively, they can be assigned to a variable, for the sake of one-line function defining.
+Anonymous function are a vital tool for creating functional code. Basically, they are a way of defining inline functions without defining them under a variable (name). They are implemented with lambda expressions. Nearly all (if not all) functions rely on them. 
 
 ## `lambda arg1, arg2, ..., argN: expression`
 It can have any number of arguments, defined as "arg1, arg2" etc. They can be then used in the expression part, which holds the body of our function. Lambda is a Callable, so if assigned to a variable, it can be called like a regular function. 
@@ -12,7 +11,7 @@ Sometimes, a small function that is used only once is needed, a lambda expressio
 add = lambda x, y: x + y
 print(add(3, 5))  # Output: 8
 ```
-Here, the lambda is used as a shorthand for defining a non-anonymous function.
+Here, the lambda is used as a shorthand for defining a non-anonymous function. Counterintuitively, lambdas can be assigned to a variable, for the sake of one-line function defining.
 ***
 
 ```python
