@@ -3,7 +3,7 @@
 For example, given a function called by f(a,b,c) we create a function that is called by f(a)(b)(c). Calling it incompletely, without all arguments returns a function that takes the missing arguments.
 
 ### Why use it?
-Currying is an amazing thing to use when writing declarative code. It can be used to pre-fill some arguments, without the need to fill them all immediately. It's especially nice when you treat functions as [First Class Citizens](https://wher-linkacz.ugh)
+Currying is an amazing thing to use when writing declarative code. It can be used to pre-fill some arguments, without the need to fill them all immediately. It's especially nice when you treat functions as [First Class Citizens](https://github.com/SoliGabiAnn/Functional-programming-course/wiki/2.-Concepts-that-we-can't-live-without#functions-as-first-class-citizens)
 
 ## Examples
 ```python
