@@ -1,22 +1,21 @@
 ## `filter(func[Callable], data[Iterable])`
 `filter` function takes two arguments: the callable that is used as a filtering condition, which should return a boolean (True/False) and the data Iterable to be filtered. It returns a **Generator** object that contains the inputted data with values matching the condition of the first argument filtered out.
 
-### Why use it?
-Given a sample code with a for loop.
+## Examples
 ```python
-names = ['Mary', 'Isla', 'Sam']
+numbers = [1,2,3,4,5,6,7]
+evens = []
+for num in numbers:
+    if num % 2 == 0:
+        evens.append(num)
 
-for i in range(len(names)):
-    names[i] = hash(names[i])
-
-print(names)
+print(evens)  # Output: [2, 4, 6, 8]
 ```
+This code can be easily reduced into:
 
-We can shorten it into:
 ```python
-names = ['Mary', 'Isla', 'Sam']
-
-secret_names = map(hash, names)
+numbers = [1,2,3,4,5,6,7]
+evens = list(filter(lambda x: x % 2 == 0, numbers))
 ```
 
 The great thing about map is that it doesn't store the transformed data in memory, it returns a generator which produces the values on-the-fly.
