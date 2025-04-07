@@ -1,4 +1,4 @@
-**Currying** is a technique tightly knit with [Composing](https://github.com/SoliGabiAnn/Functional-programming-course/wiki/Composing) that works by creating [higher order functions](https://github.com/SoliGabiAnn/Functional-programming-course/wiki/2.-Concepts-that-we-can't-live-without#first-class-and-high-order-functions) from functions taking multiple arguments.
+**Currying** is a technique tightly knit with [Composing](https://github.com/SoliGabiAnn/Functional-programming-course/wiki/Composing) that works by creating [higher order functions](https://github.com/SoliGabiAnn/Functional-programming-course/wiki/2.-Concepts-that-we-can't-live-without#first-class-and-higher-order-functions) from functions taking multiple arguments.
 
 For example, given a function called by f(a,b,c) we create a function that is called by f(a)(b)(c). Calling it incompletely, without all arguments returns a function that takes the missing arguments.
 
@@ -17,10 +17,7 @@ double = multiply(2)  # Fix `a=2`, now `double(b)` waits for `b`
 print(double(5))      # Output: 10
 ```
 
-Both examples perform the same task, but the other implements currying to extract a function that describes the task it performs.
-***
-
-
+Both examples perform the same task, but the other implements currying to extract a function that describes the task it performs, which may be used later.
 
 
 ## Useful Snippets
