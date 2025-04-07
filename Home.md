@@ -1,1 +1,3 @@
-Welcome to the Functional-programming-course wiki!
+## Welcome! 
+Thank you for giving this short course a bit of your time. Its general purpose is to demonstrate how it can be beneficial to implement *some* of the Functional Programming (further abbreviated as **"FP"**) techniques and dogmas for the sake of optimization or cleaner code. <br>
+This Wiki will present the theory separately from the exercises, they will have their own subsection; solutions can be found in the code repository. While this course teaches the general principles of FP, it's written entirely in Python as it's relatively easy to read even for beginners.
