@@ -21,7 +21,7 @@ secret_names = map(hash, names)
 
 The great thing about map is that it doesn't store the transformed data in memory, it returns a generator which produces the values on-the-fly.
 
-##itertools.starmap(func[Callable], data[iterable])
+## itertools.starmap(func[Callable], data[iterable])
 Overall it fulfills similar action as map, but for different types of function and data. It usual usecase is when called function can take tuples as an argument. So when `map()` is `function(a)`, than `itertools.starmap()` is `function(*c)`
 
 ```python
