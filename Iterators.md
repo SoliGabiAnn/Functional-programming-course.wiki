@@ -20,3 +20,5 @@ t = tuple(iterator) #materialising
 print(t) #(1, 2, 3)
 ```
 Other built-in functions that support iterators are : `in`, `not in`, `min()`, `max()`.
+### [itertools](https://docs.python.org/3/howto/functional.html#the-itertools-module)
+In recent years I've heard people say 'If you need something, the python library for it probably already exists' and it also holds true in this case. Well... in a way because we're talking about python module. Many of you will probably find it very helpful, due to commonly used iterators and numerous combinations contained within.
